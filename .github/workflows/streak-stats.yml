@@ -1,0 +1,4 @@
+- uses: DenverCoder1/github-readme-streak-stats@v1
+  with:
+    options: user=faidrn&theme=tokyonight&hide_border=true
+    path: profile/streak.svg
