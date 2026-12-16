@@ -26,6 +26,9 @@
 
 | Project | Description | Tech |
 |----------|--------------|------|
+| [⚡ Real-Time IoT Monitoring Dashboard](https://github.com/faidrn/iot-monitor) | A learning project for monitoring simulated devices through an interface built with React and TypeScript. The frontend loads the initial data from a REST API and receives telemetry updates over WebSocket without reloading the page. | Reactjs · Vite · API Rest · TypeScript · WebSockets |
+| [📈 PulseMarket — Real-Time Crypto Market Terminal](https://github.com/faidrn/pulsemarket) | Modern crypto tracking interface with SVG charts and live alerts using React, TypeScript, and WebSockets. | Reactjs · Vite · API Rest · TypeScript · WebSockets |
+| [🎞️ Movie Search Engine](https://github.com/faidrn/react-journey/tree/main/04-react-buscador-peliculas) | A web application developed with React that allows users to search for movies by title. It consumes the OMDb REST API via asynchronous requests and renders the results dynamically. | Reactjs · Vite · API Rest |
 | [🗃️ HeaderLab](https://github.com/faidrn/HeaderLab) | HeaderLab is an experimental React playground focused on building, testing, and showcasing modern navigation headers. It serves as both a component lab and a design reference for scalable, reusable, and production-ready header patterns. | Reactjs · Tailwind CSS · npm · Vite · Framer motion · React Router DOM · Lucide React  |
 | [🛒 My Quality System](https://github.com/faidrn/my-quality-system) | Web application for comprehensive organizational quality management. It provides real-time visibility into the quality system status through an interactive dashboard, manages internal and external audits, tracks non-conformities, and controls the lifecycle of quality processes. | Reactjs · Tailwind CSS · npm · Vite · Radix UI · Recharts · Lucide React · date-fns · Sonner |
 | [🛒 My Nextjs E-commerce](https://github.com/faidrn/my-nextjs-ecommerce) | A modern ecommerce web application built with Next.js that includes a full shopping experience: product catalog, filters, cart, authentication, and checkout flow. | Nextjs · Tailwind CSS · npm · API |
@@ -100,7 +103,7 @@
 
 ![Fredy's GitHub stats](https://github-readme-stats.vercel.app/api?username=faidrn&show_icons=true&theme=default)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=faidrn&layout=compact&theme=tokyonight&hide_border=true)
-![GitHub Streak](https://streak-stats.vercel.app?user=faidrn&theme=tokyonight&hide_border=true)
+![GitHub Streak](./profile/streak.svg)
 
 
 </div>
